@@ -768,6 +768,16 @@
     "local_pdf": "",
     "web": ""
   },
+  "shang2026pmm": {
+    "arxiv": "2611.41408",
+    "evidence": [
+      "arXiv abstract page",
+      "official project page and repository"
+    ],
+    "github": "https://github.com/Shadow-Weave/PMM",
+    "local_pdf": "",
+    "web": "https://shadow-weave.github.io/PMM/"
+  },
   "shi2025enhancing": {
     "arxiv": "2412.01694",
     "evidence": [
