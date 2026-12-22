@@ -412,6 +412,16 @@
     "local_pdf": "Select Less, Reason More Prioritizing Evidence Purity for Video Reasoning.pdf",
     "web": ""
   },
+  "liang2027videobrowser": {
+    "arxiv": "2512.23044",
+    "evidence": [
+      "arXiv abstract page",
+      "official project page and repository"
+    ],
+    "github": "https://github.com/chrisx599/Video-Browser",
+    "local_pdf": "",
+    "web": "https://liang-zhengyang.github.io/video-browsecomp/"
+  },
   "lin2026streamingbench": {
     "arxiv": "2411.03628",
     "evidence": [
